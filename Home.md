@@ -9,6 +9,10 @@ Se basa en un software de gestión de llamadas para cobrar por parte de una enti
 3. Users o usuarios: Su tarea es única y exclusivamente la de dar altas de registros de llamadas por lo que debe llenar un formulario con los datos de la deuda, y el resultado de la llamada.
 
 ### Diagrama de Clases
+***
+
+Cómo usar.
+![CapturaRegistros](https://ibb.co/gZg4LMR)
 
 
 
