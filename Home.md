@@ -11,7 +11,7 @@ Se basa en un software de gestión de llamadas para cobrar por parte de una enti
 ### Diagrama de Clases
 ***
 
-###Cómo Usar.
+### Cómo Usar.
 ***
 ![CapturaRegistros](https://i.ibb.co/0yJsRjG/Captura-Registros.png)
 1.,2.,3.,4.: Son botones que abren una ventana nueva según el título del botón por ejemplo el botón deudor abrirá la ventana de interacción con los deudores.
