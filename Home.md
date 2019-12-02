@@ -21,7 +21,7 @@
 6. Es un indicador de coincidencias, si hay varios registros con los mismo datos introducidos en la caja de búsqueda 
 7. Aquí inicialmente saldrá los registros que están actualmente en la base de datos, cuando se realice una búsqueda los resultados también aparecerán aquí.
 8. (['Usuario conectado': 'lo pueden hacer'], [Admin: Todo]; [Mod: Alta, Modificar]; [User: Alta]): Alta es el botón para crear un registro nuevo donde dará la opción **OBLIGATORIA!** de elegir una deuda, para modificar debes primero elegir un registro de la lista y podrás modificar parte de sus datos y para borrar un registro debes elegirlo primero.
-9. Es un botón para exportar la lista **ACTUAL!**
+9. Es un botón para exportar la lista de registros **ACTUAL!** a un archivo Excel. 
 
 
 
