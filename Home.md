@@ -12,7 +12,7 @@ Se basa en un software de gestión de llamadas para cobrar por parte de una enti
 ***
 
 Cómo usar.
-![CapturaRegistros](https://ibb.co/gZg4LMR)
+![CapturaRegistros](https://i.ibb.co/0yJsRjG/Captura-Registros.png)
 
 
 
