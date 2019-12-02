@@ -11,8 +11,16 @@ Se basa en un software de gestión de llamadas para cobrar por parte de una enti
 ### Diagrama de Clases
 ***
 
-Cómo usar.
+###Cómo Usar.
+***
 ![CapturaRegistros](https://i.ibb.co/0yJsRjG/Captura-Registros.png)
+1.,2.,3.,4.: Son botones que abren una ventana nueva según el título del botón por ejemplo el botón deudor abrirá la ventana de interacción con los deudores.
+5. Son radio box (botones de opción) para elegir con qué dato se quiere buscar uno o varios registros.
+6. Es un indicador de coincidencias, si hay varios registros con los mismo datos introducidos en la caja de búsqueda 
+7. Aquí inicialmente saldrá los registros que están actualmente en la base de datos, cuando se realice una búsqueda los resultados también aparecerán aquí.
+8. (['Usuario conectado': 'lo pueden hacer'], [Admin: Todo]; [Mod: Alta, Modificar]; [User: Alta]): Alta es el botón para crear un registro nuevo donde dará la opción **OBLIGATORIA!** de elegir una deuda, para modificar debes primero elegir un registro de la lista y podrás modificar parte de sus datos y para borrar un registro debes elegirlo primero.
+9. Es un botón para exportar la lista **ACTUAL!**
+
 
 
 
