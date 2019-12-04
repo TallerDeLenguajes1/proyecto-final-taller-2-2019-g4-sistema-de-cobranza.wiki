@@ -49,23 +49,22 @@ nuestras ventanas y sobre todo la simplicidad de su utilización e incorporació
 principal.
  Material Design en xaml nos provee de estos estilos para la mayoría de los controles de WPF.
 
-Links: 
-[Página principal](http://materialdesigninxaml.net/)
-[Repositorio de github](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit)
+### Links: 
+* [Página principal](http://materialdesigninxaml.net/)
+* [Repositorio de github](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit)
 
 ### Microsoft Office
  Tras realizar una búsqueda de métodos para poder exportar los registros buscados a un archivo excel pude encontrar que se puede agregar una referencia de interoperacion de Excel para poder trabajar con los archivos, en el cual uso para poder agregar los datos que el usuario busca para exportar.
-Links: 
-[Librería](https://docs.microsoft.com/en-us/dotnet/api/microsoft.office.interop.excel?view=excel-pia)
-[Video Guía](https://www.youtube.com/watch?v=1gk64gR-dsc)
-[Código de ayuda](https://www.aprendeaprogramar.com/mod/forum/discuss.php?d=1432)
+### Links: 
+* [Librería](https://docs.microsoft.com/en-us/dotnet/api/microsoft.office.interop.excel?view=excel-pia)
+* [Video Guía](https://www.youtube.com/watch?v=1gk64gR-dsc)
+* [Código de ayuda](https://www.aprendeaprogramar.com/mod/forum/discuss.php?d=1432)
 ### MD5 Password Encryption
  En criptografía, MD5 (abreviatura de Message-Digest Algorithm 5, Algoritmo de Resumen del Mensaje 5) es un algoritmo de reducción criptográfico de 128 bits ampliamente usado. Uno de sus usos es el de comprobar que algún archivo no haya sido modificado.
-
-Links: 
-[Definición/Explicación](https://es.wikipedia.org/wiki/MD5)
-[Código ayuda](https://stackoverflow.com/questions/11454004/calculate-a-md5-hash-from-a-string)
-[Página de la librería](https://docs.microsoft.com/en-us/dotnet/api/system.security.cryptography.md5?view=netframework-4.8)
+### Links: 
+* [Definición/Explicación](https://es.wikipedia.org/wiki/MD5)
+* [Código ayuda](https://stackoverflow.com/questions/11454004/calculate-a-md5-hash-from-a-string)
+* [Página de la librería](https://docs.microsoft.com/en-us/dotnet/api/system.security.cryptography.md5?view=netframework-4.8)
 
 
 
