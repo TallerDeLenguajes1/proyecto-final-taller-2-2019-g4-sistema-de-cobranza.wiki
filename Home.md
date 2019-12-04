@@ -27,6 +27,12 @@
    1. Campos de ingreso de datos del usuario.
    2. Es un botón que sirve para mostrar la contraseña ingresada, si se presiona otra vez se vuelve a ocultar.
    3. Si los datos ingresados en los campos son correctos se procederá a la ventana principal del software.
+
+
+Nota: El usuario administrador por defecto es:
+Usuario: admin
+Contraseña: admin
+
 ### Ventana de Registros
 ![CapturaRegistros](https://i.ibb.co/9r9DNxt/Captura-Registros.png)
    1. Son botones que abren una ventana nueva según el título del botón por ejemplo el botón deudor abrirá la ventana de interacción con los deudores.
@@ -115,10 +121,15 @@ Para importar en mySqlWorkBench:
 3. Correr el script CobranzaDB.sql.
 
 Nota: En caso de error o usar un workbench anterior a la version 8, se debe cambiar la linea 50:
-"/*!50003 SET collation_connection  = utf8mb4_0900_ai_ci"
-por
-"/*!50003 SET collation_connection  = utf8mb4_general_ci"
 
+
+"/*!50003 SET collation_connection  = utf8mb4_0900_ai_ci"
+
+
+por
+
+
+"/*!50003 SET collation_connection  = utf8mb4_general_ci"
 
 
 
