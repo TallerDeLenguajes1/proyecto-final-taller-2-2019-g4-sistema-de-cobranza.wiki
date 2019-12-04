@@ -30,6 +30,44 @@
    4. Aquí inicialmente saldrá los registros que están actualmente en la base de datos, cuando se realice una búsqueda los resultados también aparecerán aquí.
    5. (['Usuario conectado': 'lo pueden hacer'], [Admin: Todo]; [Mod: Alta, Modificar]; [User: Alta]): Alta es el botón para crear un registro nuevo donde dará la opción **OBLIGATORIA!** de elegir una deuda, para modificar debes primero elegir un registro de la lista y podrás modificar parte de sus datos y para borrar un registro debes elegirlo primero.
    6. Es un botón para exportar la lista de registros **ACTUAL!** a un archivo Excel.
+## Recursos Añadidos
+***
+### Material Design Xaml
+ Al iniciar el desarrollo de la interfaz gráfica de nuestro proyecto empezamos a buscar librerías que 
+nos permitieran mejorar la apariencia de nuestras ventanas, manteniendo una coherencia entre ellas y los 
+objetos que contenían. Produciendo así una interfaz mas intuitiva y fácil de utilizar.
+
+ En esta búsqueda fue que nos encontramos con la librería MaterialDesignEnXaml. Esta nos resulto muy apropiada
+debido la gran cantidad de estilos que provee, la flexibilidad que permite a la hora de diseñar 
+nuestras ventanas y sobre todo la simplicidad de su utilización e incorporación. 
+
+ Esta librería esta basada en Material Design, un lenguaje visual que sintetiza los principios clásicos del buen diseño con la innovación de la tecnología y la ciencia. Fue desarrollado por Google en 2014 enfocado en el sistema android, pero su filosofía fue expandiéndose a todos los servicios de Google como Youtube y Gmail.
+
+ Material Design recibe su nombre por estar basado en objetos materiales. 
+ Piezas colocadas en un espacio (lugar) y con un tiempo (movimiento) determinado.
+ Es un diseño donde la profundidad, las superficies, los bordes, las sombras y los colores juegan un papel
+principal.
+ Material Design en xaml nos provee de estos estilos para la mayoría de los controles de WPF.
+
+Links: 
+[Página principal](http://materialdesigninxaml.net/)
+[Repositorio de github](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit)
+
+### Microsoft Office
+ Tras realizar una búsqueda de métodos para poder exportar los registros buscados a un archivo excel pude encontrar que se puede agregar una referencia de interoperacion de Excel para poder trabajar con los archivos, en el cual uso para poder agregar los datos que el usuario busca para exportar.
+Links: 
+[Librería](https://docs.microsoft.com/en-us/dotnet/api/microsoft.office.interop.excel?view=excel-pia)
+[Video Guía](https://www.youtube.com/watch?v=1gk64gR-dsc)
+[Código de ayuda](https://www.aprendeaprogramar.com/mod/forum/discuss.php?d=1432)
+### MD5 Password Encryption
+ En criptografía, MD5 (abreviatura de Message-Digest Algorithm 5, Algoritmo de Resumen del Mensaje 5) es un algoritmo de reducción criptográfico de 128 bits ampliamente usado. Uno de sus usos es el de comprobar que algún archivo no haya sido modificado.
+
+Links: 
+[Definición/Explicación](https://es.wikipedia.org/wiki/MD5)
+[Código ayuda](https://stackoverflow.com/questions/11454004/calculate-a-md5-hash-from-a-string)
+[Página de la librería](https://docs.microsoft.com/en-us/dotnet/api/system.security.cryptography.md5?view=netframework-4.8)
+
+
 
 
 
