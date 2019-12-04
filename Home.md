@@ -19,6 +19,7 @@
 ***
 ### Ventana de Conexión
 ![VentanaLogIn](https://i.ibb.co/94DYrCq/Ventanalogin.png)
+ Ésta es la primera ventana con la que vas a tener que interactuar para poder usar éste software. Consta de los siguientes elementos:
    1. Campos de ingreso de datos del usuario.
    2. Es un botón que sirve para mostrar la contraseña ingresada, si se presiona otra vez se vuelve a ocultar.
    3. Si los datos ingresados en los campos son correctos se procederá a la ventana principal del software.
