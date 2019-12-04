@@ -105,6 +105,12 @@ principal.
 [Video explicativo](https://www.youtube.com/watch?v=NJiy2gV5upc)
 
 
+***
+### importar Base de Datos
+
+Para la base de datos utilizamos mysql.
+Para importar se debe abrir el mysqlWorkBench y abrir el script CobranzaDB.sql y correrlo
+
 
 
 
