@@ -30,7 +30,11 @@
 
 
 Nota: El usuario administrador por defecto es:
+
+
 Usuario: admin
+
+
 Contraseña: admin
 
 ### Ventana de Registros
