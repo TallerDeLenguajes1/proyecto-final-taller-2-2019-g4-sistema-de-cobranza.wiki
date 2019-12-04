@@ -53,7 +53,7 @@ principal.
 * [Página principal](http://materialdesigninxaml.net/)
 * [Repositorio de github](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit)
 
-### Microsoft Office
+### Microsoft Office Interoperation
  Tras realizar una búsqueda de métodos para poder exportar los registros buscados a un archivo excel pude encontrar que se puede agregar una referencia de interoperacion de Excel para poder trabajar con los archivos, en el cual uso para poder agregar los datos que el usuario busca para exportar.
 ### Links: 
 * [Librería](https://docs.microsoft.com/en-us/dotnet/api/microsoft.office.interop.excel?view=excel-pia)
