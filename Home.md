@@ -18,6 +18,7 @@
 ***
 ### Archivo configuracion
 ![ArchivoConfig](https://i.ibb.co/tCWY1sc/Sin-t-tulo.png)
+  
   Archivo de configuraciòn: sirve para configurar los datos de la conexiòn a la base de datos sin necesidad de cambiar el còdigo del programa.
 ### Ventana de Conexión
  Ésta es la primera ventana con la que vas a tener que interactuar para poder usar éste software. Consta de los siguientes elementos:
