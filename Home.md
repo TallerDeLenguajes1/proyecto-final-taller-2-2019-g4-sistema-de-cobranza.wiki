@@ -28,35 +28,37 @@
 ![CapturaRegistros](https://i.ibb.co/9r9DNxt/Captura-Registros.png)
    1. Son botones que abren una ventana nueva según el título del botón por ejemplo el botón deudor abrirá la ventana de interacción con los deudores.
    2. Son radio box (botones de opción) para elegir con qué dato se quiere buscar uno o varios registros.
-   3. Es un indicador de coincidencias, si hay varios registros con los mismos datos introducidos en la caja de búsqueda.
+   3. Es un indicador de coincidencias encontradas, si no hay nada en la caja de búsqueda se mostrarán todos los elementos de la base de datos.
    4. Aquí inicialmente saldrá los registros que están actualmente en la base de datos, cuando se realice una búsqueda los resultados también aparecerán aquí.
    5. (['Usuario conectado': 'lo pueden hacer'], [Admin: Todo]; [Mod: Alta, Modificar]; [User: Alta]): Alta es el botón para crear un registro nuevo donde dará la opción **OBLIGATORIA!** de elegir una deuda, para modificar debes primero elegir un registro de la lista y podrás modificar parte de sus datos y para borrar un registro debes elegirlo primero.
    6. Es un botón para exportar la lista de registros **ACTUAL!** a un archivo Excel.
 ### Ventana Deudores
-[Ventana Deudores](https://i.ibb.co/ygtQJn1/Deudores.png)
+![Ventana Deudores](https://i.ibb.co/ygtQJn1/Deudores.png)
   1. Son radio box (botones de opción) para elegir con qué dato se quiere buscar uno o varios deudores.
-  2. Es un indicador de coincidencias, si hay varios deudores con los mismos datos introducidos en la caja de búsqueda.
+  2. Es un indicador de coincidencias encontradas, si no hay nada en la caja de búsqueda se mostrarán todos los elementos de la base de datos.
   3. Aquí inicialmente saldrá los deudores que están actualmente en la base de datos, cuando se realice una búsqueda los resultados también aparecerán aquí.
-  4. (['Usuario conectado': 'lo pueden hacer'], [Admin: Todo]; [Mod: Alta, Modificar]; [User: Nada]): Alta es el botón para crear un Deudor nuevo, para modificar debes primero elegir un deudor de la lista y podrás modificar parte de sus datos y para borrar un deudor debes elegirlo primero.
+  4. (['Usuario conectado': 'lo pueden hacer'], [Admin: Todo]; [Mod: Alta, Modificar]; [User: Nada]): Alta es el botón para crear un deudor nuevo (Si ingresas mal el DNI de un deudor debes borrar al deudor y darlo de alta de nuevo), para modificar debes primero elegir un deudor de la lista y podrás modificar parte de sus datos y para borrar un deudor debes elegirlo primero.
 
 ### Ventana Deudas
-[Ventana Deudas](https://i.ibb.co/pX5wzyt/Deudas.png)
+![Ventana Deudas](https://i.ibb.co/pX5wzyt/Deudas.png)
   1. Son radio box (botones de opción) para elegir con qué dato se quiere buscar una o varias deudas.
-  2. Es un indicador de coincidencias, si hay varias deudas con los mismos datos introducidos en la caja de búsqueda.
-  3. (['Usuario conectado': 'lo pueden hacer'], [Admin: Todo]; [Mod: Alta, Modificar]; [User: Nada]): Alta es el botón para crear una deuda nueva, para modificar debes primero elegir una deuda de la lista y podrás modificar parte de sus datos y para borrar una deuda debes elegirla primero.
+  2. Es un indicador de coincidencias encontradas, si no hay nada en la caja de búsqueda se mostrarán todos los elementos de la base de datos.
+  3. (['Usuario conectado': 'lo pueden hacer'], [Admin: Todo]; [Mod: Alta, Modificar]; [User: Nada]): Alta es el botón para crear una deuda nueva, para modificar debes primero elegir una deuda de la lista y podrás modificar parte de sus datos y para borrar una deuda debes de elegirla primero.
 
 ### Ventana Empresa
-[Ventana Empresa](https://i.ibb.co/7jddfRy/Empresas.png)
-  1. Son radio box (botones de opción) para elegir con qué dato se quiere buscar una o varias Empresas.
-  2. Es un indicador de coincidencias, si hay varias empresas con los mismos datos introducidos en la caja de búsqueda.
+![Ventana Empresa](https://i.ibb.co/7jddfRy/Empresas.png)
+  1. Son radio box (botones de opción) para elegir con qué dato se quiere buscar una o varias empresas.
+  2. Es un indicador de coincidencias encontradas, si no hay nada en la caja de búsqueda se mostrarán todos los elementos de la base de datos.
   3. Aquí inicialmente saldrá las empresas que están actualmente en la base de datos, cuando se realice una búsqueda los resultados también aparecerán aquí.
-  4. (['Usuario conectado': 'lo pueden hacer'], [Admin: Todo]; [Mod: Alta, Modificar]; [User: Nada]): Alta es el botón para crear una Empresa nueva, para modificar debes primero elegir una empresa de la lista y podrás modificar parte de sus datos y para borrar una empresa debes elegirla primero.
+  4. (['Usuario conectado': 'lo pueden hacer'], [Admin: Todo]; [Mod: Alta, Modificar]; [User: Nada]): Alta es el botón para crear una empresa nueva, para modificar debes primero elegir una empresa de la lista y podrás modificar parte de sus datos y para borrar una empresa debes de elegirla primero.
 
 ### Ventana Usuario
-[Ventana Usuarios](https://i.ibb.co/D4sTJJd/Usuarios.png)
+![Ventana Usuarios](https://i.ibb.co/D4sTJJd/Usuarios.png)
+
+  El usuario "Admin" es el único que puede ver, crear, modificar y/o borrar usuarios por lo que es el único que puede entrar en ésta ventana.
   1. Son radio box (botones de opción) para elegir con qué dato se quiere buscar uno o varios usuarios.
-  2. Es un indicador de coincidencias, si hay varios usuarios con los mismos datos introducidos en la caja de búsqueda.
-  3. (['Usuario conectado': 'lo pueden hacer'], [Admin: Todo]; [Mod: Alta, Modificar]; [User: Nada]): Alta es el botón para crear una deuda nueva, para modificar debes primero elegir una deuda de la lista y podrás modificar parte de sus datos y para borrar una deuda debes elegirla primero.
+  2. Es el cuadro de búsqueda para encontrar usuarios por su nombre, si no hay nada en la caja de búsqueda se mostrarán todos los elementos de la base de datos.
+  3. (['Usuario conectado': 'lo pueden hacer'], [Admin: Todo]; [Mod: Invisible]; [User: Invisible]): Alta es el botón para crear un usuario nuevo, para modificar debes primero elegir un usuario de la lista y podrás modificar parte de sus datos y para borrar un usuario debes de elegirlo primero.
 
 ## Recursos Añadidos
 ***
