@@ -106,10 +106,18 @@ principal.
 
 
 ***
-### importar Base de Datos
+### Base de Datos
 
 Para la base de datos utilizamos mysql.
-Para importar se debe abrir el mysqlWorkBench y abrir el script CobranzaDB.sql y correrlo
+Para importar en mySqlWorkBench:
+1. Crear un nuevo schema. 
+2. Seleccionarlo como destino.
+3. Correr el script CobranzaDB.sql.
+
+Nota: En caso de error o usar un workbench anterior a la version 8, se debe cambiar la linea 50:
+"/*!50003 SET collation_connection  = utf8mb4_0900_ai_ci"
+por
+"/*!50003 SET collation_connection  = utf8mb4_general_ci"
 
 
 
